@@ -21,7 +21,7 @@ Gem::Specification.new do |s|
   s.rdoc_options      = [ "--charset=UTF-8" ]
 
   s.add_dependency "multi_json"
-  s.add_dependency "faraday"
+  s.add_dependency "faraday", '>= 0.14', "< 1"
 
   if defined?(RUBY_VERSION) && RUBY_VERSION < '1.9'
     s.add_dependency "system_timer"
@@ -41,14 +41,14 @@ Gem::Specification.new do |s|
 
   s.add_development_dependency "ansi"
   s.add_development_dependency "shoulda-context"
-  s.add_development_dependency "mocha"
+  s.add_development_dependency "mocha", "~> 1.0"
   s.add_development_dependency "turn"
   s.add_development_dependency "yard"
   s.add_development_dependency "pry"
   s.add_development_dependency "ci_reporter", "~> 1.9"
 
   # Gems for testing integrations
-  s.add_development_dependency "curb"   unless defined? JRUBY_VERSION
+  s.add_development_dependency "curb", '~> 0.9.11'   unless defined? JRUBY_VERSION
   s.add_development_dependency "patron" unless defined? JRUBY_VERSION
   s.add_development_dependency "typhoeus", '~> 0.6'
   s.add_development_dependency "net-http-persistent"

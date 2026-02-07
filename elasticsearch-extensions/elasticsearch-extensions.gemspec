@@ -40,7 +40,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency "awesome_print"
 
   s.add_development_dependency "shoulda-context"
-  s.add_development_dependency "mocha"
+  s.add_development_dependency "mocha", "~> 1.0"
   s.add_development_dependency "turn"
   s.add_development_dependency "yard"
   s.add_development_dependency "pry"
